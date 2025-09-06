@@ -1,0 +1,137 @@
+body{
+    margin: 0%;
+    font-style:oblique;
+}
+.nav{
+    height: 50px;
+    background-color: #fff;
+}
+.nav ul {
+    display: flex;
+    justify-content: space-between;
+    list-style: none;   
+    width: 50%;
+    
+}
+.nav a{ 
+    text-decoration: none;
+    color: black;
+    justify-content: center;
+    align-items: center;
+}
+.nav img{
+    width: 189px;
+    height: 54px;
+    margin-top: 15px;
+    margin-left: 52px;
+    background-color: #fff;
+}
+.inicio{
+    display: flex;
+    background-image: url(/assets/back1.jpg);
+    background-position: center;
+    background-size: cover;
+    width: auto;
+    height: 800px;
+}
+.inicio h1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 90px;
+    color: #fff;
+}
+
+h2{
+    font-size: 40px;
+    color:#fff; 
+    
+}
+.sub {
+    display: flex;
+    justify-content: space-between;
+    color: white;
+}
+.green{
+    background-color: #6CDD3C;
+    width:1400px ;
+    height:75px;
+    padding: 10px;
+    text-align: center;
+}
+.red{
+    background-color: #CF0000;
+    width: 565px;
+    height: 75px;
+    padding: 10px;
+    text-align: center;
+}
+.programas{
+    display: flex;
+    justify-content: space-between;
+    font-size: 30px;
+    color: #fff;
+    text-align:center ;
+}
+
+.programas div{
+    width: 430px;
+    height: 430px;  
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.ingles{
+    
+    background-image: url(/assets/programas/ingles.jpg);
+    background-position: center;
+    background-size: cover;
+    
+}
+.web{
+    background-image: url(/assets/programas/web.jpg);
+    background-position: center;
+    background-size: cover;
+}
+.financiero{
+    background-image: url(/assets/programas/financiero.jpg);
+    background-position: center;
+    background-size: cover;
+}
+.infancia{
+    background-image: url(/assets/programas/infancia.jpg);
+    background-position: center;
+    background-size: cover;
+}
+.inscripcion{
+    
+    display: flex;
+    flex-direction: column;
+    width: 945px;
+}
+.inscripcion p{
+    color: black;
+    font-size: 20px;
+}
+.inscripcion h3{
+    font-size: 40px;
+    color: black;
+    text-align: center;
+}
+ .button{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+    
+    background-color: #760468;
+    width: 422px;
+    height: 72px;
+}
+.morado{
+background-color: #760468;
+}
+.naranja{
+   background-color: #CF0000E5;
+}
