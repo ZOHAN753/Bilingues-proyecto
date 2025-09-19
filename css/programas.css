@@ -1,0 +1,9 @@
+.nav{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.icons-nav{
+    width: 20px;
+    height: 20px;
+}
