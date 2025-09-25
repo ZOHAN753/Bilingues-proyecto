@@ -1,0 +1,135 @@
+/* nav */ 
+.nav{
+    display: flex;
+    justify-content: space-between;
+    background-color: #fff;
+    width: auto;
+}
+.logo{
+    height: 54px;
+    width: 189px;
+}
+.logosredessociales img{
+height: 20px;
+width:20px ;
+}
+.llamada{
+    width: 20px;
+    height: 20px;
+}
+/* titulomorado*/ 
+.titulomorado{
+    background-color:  #E3129AE5;
+;
+    width: 413px;
+    height: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    
+}
+.titulomorado p{
+    color:#fff;
+    font-family: "Ubuntu", sans-serif;
+}
+.segundotitulomorado{
+    background-color: #E3129AE5;
+;
+    width: 413px;
+    height: 50px;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.segundotitulomorado h2{
+    color:#fff;
+    font-family: "Ubuntu", sans-serif;
+    display: flex;
+
+}
+
+.header{
+
+    background-image: url(img/infancia/infanciaback.jpg);
+    background-position: center;
+    background-size: cover;
+    width:1366px;
+    height: 684px;
+    width: 100%;
+}  
+/*cuerpo*/ 
+.body{
+background-color: #fff;
+}
+.tituloprincipal span{
+ 
+  background: #E3129AE5;
+background: linear-gradient(171deg, rgb(221, 30, 180) 100%, rgb(241, 19, 230) 100%);
+}
+.formulario p{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+width: 50%;
+
+}
+.titulosecundario span{
+ 
+  background: #E3129AE5;
+background: linear-gradient(171deg, rgb(245, 18, 226) 100%, rgb(197, 9, 235) 100%);
+}
+ 
+.titulosecundario span{
+    
+    background: #E3129AE5;
+}
+.titulosecundario{
+    display: flex;
+    justify-content: center;
+    text-align: center ;
+}
+/* carrucel */ 
+.carrucel{
+    display: flex;
+    
+   
+}   
+
+
+/* final */ 
+.parte2{
+    display: flex;
+}
+.parrafo{
+    margin-right: 20px;
+    background-color:  #E3129A;
+    ;
+    width: 470px;
+    height: 40px;
+}
+.parrafo2{
+    background-color:  #E3129A;
+    ;
+    width: 470px;
+    height: 40px;
+}
+
+.textomonda{
+    font-size: 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    font-family: "Ubuntu", sans-serif;
+}
+
+.textomonda p{
+    text-align: center;
+    font-style: italic;
+    width: 50%;
+}
+
+
